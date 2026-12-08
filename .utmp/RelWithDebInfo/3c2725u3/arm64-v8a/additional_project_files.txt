@@ -1,0 +1,17 @@
+E:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\GAToUnityCallbacks.h
+E:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\MacroEnd.h
+E:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\MacroHeaderBegin.h
+E:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\MacroSourceBegin.h
+E:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAApplication.h
+E:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAConfiguration.h
+E:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGADebug.h
+E:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAEvents.h
+E:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAInput.h
+E:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGASoftKeyboard.h
+E:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGASoftKeyboardCallbacks.h
+E:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGATypes.h
+E:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAVersion.h
+E:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UnityToGACallbacks.h
+E:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UnityToGAConfigurationCallbacks.h
+E:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UnityToGAKeyEventCallbacks.h
+E:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UnityToGAMotionEventCallbacks.h

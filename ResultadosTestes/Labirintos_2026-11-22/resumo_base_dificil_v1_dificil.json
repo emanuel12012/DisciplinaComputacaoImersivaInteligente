@@ -1,0 +1,148 @@
+{
+ "base_dificil": {
+  "Gerações executadas": 20,
+  "Aprovação na 1ª tentativa": "3 (15%)",
+  "Aprovação na 2ª tentativa": "5 (25%)",
+  "Fallback": "12 (60%)",
+  "Eficácia da correção (2ª aprovada / 2ª enviada)": "5/17",
+  "Média de correções do C# (aprovadas)": "1.5",
+  "Cobertura média da IA (aprovadas)": "94%",
+  "Letras ignoradas (média, aprovadas)": "25.8",
+  "Média de becos sem saída — IA": "6.4",
+  "Média de becos sem saída — fallback": "1.2",
+  "Média de bifurcações — IA": "7.9",
+  "Média de bifurcações — fallback": "4.8",
+  "Média de caminho mínimo (salas) — IA": "9.8",
+  "Média de caminho mínimo (salas) — fallback": "10.3",
+  "Média de caminho mínimo (células) — IA": "17.5",
+  "Média de caminho mínimo (células) — fallback": "18.7",
+  "Média de decisões no caminho mínimo — IA": "5.8",
+  "Média de decisões no caminho mínimo — fallback": "3.0",
+  "Média de profundidade média dos becos — IA": "1.7",
+  "Média de profundidade média dos becos — fallback": "1.5",
+  "Média de caminhos alternativos — IA": "2.0",
+  "Média de caminhos alternativos — fallback": "2.4",
+  "Média de retas ≥3 ligações — IA": "3.5",
+  "Média de retas ≥3 ligações — fallback": "3.8",
+  "Média de salas fora do caminho — IA": "15.2",
+  "Média de salas fora do caminho — fallback": "14.7",
+  "Proporção H média (IA)": "0.48",
+  "Salas acessíveis (mín, todas)": "25/25",
+  "Diversidade Hamming média — todas / só IA": "13.7% / 13.5%",
+  "Diferença Jaccard das ligações — todas / só IA": "48% / 48%",
+  "Par mais parecido (Hamming mín.) / matrizes idênticas": "4.1% / 0",
+  "Tempo narrativa (média)": "3.5s",
+  "Tempo HTTP 1ª tentativa (média; máx)": "9.1s; 26.5s",
+  "Tempo HTTP 2ª tentativa (média; máx)": "9.7s; 27.4s",
+  "Tempo total da geração (média; máx)": "21.1s; 38.8s",
+  "Tempo do fallback (média)": "100 ms",
+  "Erros de JSON/formato (gerações)": 3,
+  "Motivos de rejeição (tentativas)": {
+   "poucos becos sem saída": 2,
+   "dependência do C#": 11,
+   "túneis repetidos": 13,
+   "formato": 3
+  },
+  "Comprimento médio dos túneis escritos": "4.55 letras (pedido 3–6)",
+  "Túneis mais frequentes": [
+   [
+    "FEDDF",
+    45
+   ],
+   [
+    "FEDD",
+    43
+   ],
+   [
+    "DFEF",
+    28
+   ],
+   [
+    "FDFD",
+    27
+   ],
+   [
+    "EDFDF",
+    26
+   ],
+   [
+    "EDFED",
+    25
+   ]
+  ]
+ },
+ "v1_dificil": {
+  "Gerações executadas": 20,
+  "Aprovação na 1ª tentativa": "8 (40%)",
+  "Aprovação na 2ª tentativa": "3 (15%)",
+  "Fallback": "9 (45%)",
+  "Eficácia da correção (2ª aprovada / 2ª enviada)": "3/12",
+  "Média de correções do C# (aprovadas)": "0.6",
+  "Cobertura média da IA (aprovadas)": "97%",
+  "Letras ignoradas (média, aprovadas)": "30.8",
+  "Média de becos sem saída — IA": "5.3",
+  "Média de becos sem saída — fallback": "1.7",
+  "Média de bifurcações — IA": "7.3",
+  "Média de bifurcações — fallback": "3.2",
+  "Média de caminho mínimo (salas) — IA": "10.3",
+  "Média de caminho mínimo (salas) — fallback": "12.6",
+  "Média de caminho mínimo (células) — IA": "18.5",
+  "Média de caminho mínimo (células) — fallback": "23.1",
+  "Média de decisões no caminho mínimo — IA": "5.4",
+  "Média de decisões no caminho mínimo — fallback": "2.3",
+  "Média de profundidade média dos becos — IA": "1.8",
+  "Média de profundidade média dos becos — fallback": "2.5",
+  "Média de caminhos alternativos — IA": "1.9",
+  "Média de caminhos alternativos — fallback": "1.4",
+  "Média de retas ≥3 ligações — IA": "3.5",
+  "Média de retas ≥3 ligações — fallback": "2.8",
+  "Média de salas fora do caminho — IA": "14.7",
+  "Média de salas fora do caminho — fallback": "12.4",
+  "Proporção H média (IA)": "0.45",
+  "Salas acessíveis (mín, todas)": "25/25",
+  "Diversidade Hamming média — todas / só IA": "14.6% / 14.6%",
+  "Diferença Jaccard das ligações — todas / só IA": "51% / 51%",
+  "Par mais parecido (Hamming mín.) / matrizes idênticas": "6.6% / 0",
+  "Tempo narrativa (média)": "4.0s",
+  "Tempo HTTP 1ª tentativa (média; máx)": "9.2s; 26.4s",
+  "Tempo HTTP 2ª tentativa (média; máx)": "8.6s; 12.6s",
+  "Tempo total da geração (média; máx)": "18.6s; 42.0s",
+  "Tempo do fallback (média)": "110 ms",
+  "Erros de JSON/formato (gerações)": 1,
+  "Motivos de rejeição (tentativas)": {
+   "3 corredores retos de ponta a ponta": 1,
+   "4 corredores retos de ponta a ponta": 2,
+   "túneis repetidos": 3,
+   "dependência do C#": 8,
+   "poucos becos sem saída": 6,
+   "formato": 1
+  },
+  "Comprimento médio dos túneis escritos": "7.15 letras (pedido 3–6)",
+  "Túneis mais frequentes": [
+   [
+    "FDFDFDFDF",
+    14
+   ],
+   [
+    "DFDFDFDFD",
+    13
+   ],
+   [
+    "DFDFDF",
+    13
+   ],
+   [
+    "FDFDDE",
+    11
+   ],
+   [
+    "FDFDFDF",
+    11
+   ],
+   [
+    "DEDDFEFF",
+    11
+   ]
+  ]
+ }
+}

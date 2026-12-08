@@ -1,0 +1,2 @@
+D:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+D:\BACKUP MESTRADO UNITY\My projectREMOTO - Versao estavel\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

@@ -1,0 +1,246 @@
+==================== base_facil
+Gerações executadas: 3
+Aprovação na 1ª tentativa: 0 (0%)
+Aprovação na 2ª tentativa: 0 (0%)
+Fallback: 0 (0%)
+Eficácia da correção (2ª aprovada / 2ª enviada): 0/0
+Média de correções do C# (aprovadas): 0.0
+Cobertura média da IA (aprovadas): nan%
+Letras ignoradas (média, aprovadas): 0.0
+Média de becos sem saída — IA: 2.7
+Média de becos sem saída — fallback: nan
+Média de bifurcações — IA: 3.0
+Média de bifurcações — fallback: nan
+Média de caminho mínimo (salas) — IA: 5.0
+Média de caminho mínimo (salas) — fallback: nan
+Média de caminho mínimo (células) — IA: 8.0
+Média de caminho mínimo (células) — fallback: nan
+Média de decisões no caminho mínimo — IA: 3.0
+Média de decisões no caminho mínimo — fallback: nan
+Média de profundidade média dos becos — IA: 1.2
+Média de profundidade média dos becos — fallback: nan
+Média de caminhos alternativos — IA: 0.7
+Média de caminhos alternativos — fallback: nan
+Média de retas ≥3 ligações — IA: 0.0
+Média de retas ≥3 ligações — fallback: nan
+Média de salas fora do caminho — IA: 4.0
+Média de salas fora do caminho — fallback: nan
+Proporção H média (IA): 0.62
+Salas acessíveis (mín, todas): 9/9
+Diversidade Hamming média — todas / só IA: 9.5% / 9.5%
+Diferença Jaccard das ligações — todas / só IA: 40% / 40%
+Par mais parecido (Hamming mín.) / matrizes idênticas: 2.0% / 0
+Tempo narrativa (média): 7.4s
+Tempo HTTP 1ª tentativa (média; máx): 8.7s; 12.0s
+Tempo HTTP 2ª tentativa (média; máx): -
+Tempo total da geração (média; máx): 16.4s; 25.7s
+Tempo do fallback (média): -
+Erros de JSON/formato (gerações): 0
+Motivos de rejeição (tentativas): {'': 3}
+Comprimento médio dos túneis escritos: nan letras (pedido 3–6)
+Túneis mais frequentes: []
+==================== base_medio
+Gerações executadas: 20
+Aprovação na 1ª tentativa: 6 (30%)
+Aprovação na 2ª tentativa: 5 (25%)
+Fallback: 9 (45%)
+Eficácia da correção (2ª aprovada / 2ª enviada): 5/14
+Média de correções do C# (aprovadas): 0.6
+Cobertura média da IA (aprovadas): 96%
+Letras ignoradas (média, aprovadas): 12.6
+Média de becos sem saída — IA: 4.1
+Média de becos sem saída — fallback: 0.8
+Média de bifurcações — IA: 4.4
+Média de bifurcações — fallback: 2.6
+Média de caminho mínimo (salas) — IA: 7.2
+Média de caminho mínimo (salas) — fallback: 9.0
+Média de caminho mínimo (células) — IA: 12.4
+Média de caminho mínimo (células) — fallback: 16.0
+Média de decisões no caminho mínimo — IA: 3.5
+Média de decisões no caminho mínimo — fallback: 1.9
+Média de profundidade média dos becos — IA: 1.8
+Média de profundidade média dos becos — fallback: 1.8
+Média de caminhos alternativos — IA: 0.8
+Média de caminhos alternativos — fallback: 1.4
+Média de retas ≥3 ligações — IA: 1.7
+Média de retas ≥3 ligações — fallback: 2.3
+Média de salas fora do caminho — IA: 8.8
+Média de salas fora do caminho — fallback: 7.0
+Proporção H média (IA): 0.48
+Salas acessíveis (mín, todas): 16/16
+Diversidade Hamming média — todas / só IA: 12.6% / 13.5%
+Diferença Jaccard das ligações — todas / só IA: 48% / 51%
+Par mais parecido (Hamming mín.) / matrizes idênticas: 6.2% / 0
+Tempo narrativa (média): 3.2s
+Tempo HTTP 1ª tentativa (média; máx): 4.4s; 8.3s
+Tempo HTTP 2ª tentativa (média; máx): 5.8s; 8.6s
+Tempo total da geração (média; máx): 11.9s; 17.0s
+Tempo do fallback (média): 103 ms
+Erros de JSON/formato (gerações): 1
+Motivos de rejeição (tentativas): {'dependência do C#': 13, '3 corredores retos de ponta a ponta': 5, '4 corredores retos de ponta a ponta': 1, 'poucos becos sem saída': 2, 'formato': 1, 'túneis repetidos': 1}
+Comprimento médio dos túneis escritos: 3.61 letras (pedido 3–6)
+Túneis mais frequentes: [('DFF', 21), ('FDF', 15), ('DFE', 14), ('FED', 13), ('DEF', 10), ('EDF', 10)]
+==================== base_dificil
+Gerações executadas: 20
+Aprovação na 1ª tentativa: 3 (15%)
+Aprovação na 2ª tentativa: 5 (25%)
+Fallback: 12 (60%)
+Eficácia da correção (2ª aprovada / 2ª enviada): 5/17
+Média de correções do C# (aprovadas): 1.5
+Cobertura média da IA (aprovadas): 94%
+Letras ignoradas (média, aprovadas): 25.8
+Média de becos sem saída — IA: 6.4
+Média de becos sem saída — fallback: 1.2
+Média de bifurcações — IA: 7.9
+Média de bifurcações — fallback: 4.8
+Média de caminho mínimo (salas) — IA: 9.8
+Média de caminho mínimo (salas) — fallback: 10.3
+Média de caminho mínimo (células) — IA: 17.5
+Média de caminho mínimo (células) — fallback: 18.7
+Média de decisões no caminho mínimo — IA: 5.8
+Média de decisões no caminho mínimo — fallback: 3.0
+Média de profundidade média dos becos — IA: 1.7
+Média de profundidade média dos becos — fallback: 1.5
+Média de caminhos alternativos — IA: 2.0
+Média de caminhos alternativos — fallback: 2.4
+Média de retas ≥3 ligações — IA: 3.5
+Média de retas ≥3 ligações — fallback: 3.8
+Média de salas fora do caminho — IA: 15.2
+Média de salas fora do caminho — fallback: 14.7
+Proporção H média (IA): 0.48
+Salas acessíveis (mín, todas): 25/25
+Diversidade Hamming média — todas / só IA: 13.7% / 13.5%
+Diferença Jaccard das ligações — todas / só IA: 48% / 48%
+Par mais parecido (Hamming mín.) / matrizes idênticas: 4.1% / 0
+Tempo narrativa (média): 3.5s
+Tempo HTTP 1ª tentativa (média; máx): 9.1s; 26.5s
+Tempo HTTP 2ª tentativa (média; máx): 9.7s; 27.4s
+Tempo total da geração (média; máx): 21.1s; 38.8s
+Tempo do fallback (média): 100 ms
+Erros de JSON/formato (gerações): 3
+Motivos de rejeição (tentativas): {'poucos becos sem saída': 2, 'dependência do C#': 11, 'túneis repetidos': 13, 'formato': 3}
+Comprimento médio dos túneis escritos: 4.55 letras (pedido 3–6)
+Túneis mais frequentes: [('FEDDF', 45), ('FEDD', 43), ('DFEF', 28), ('FDFD', 27), ('EDFDF', 26), ('EDFED', 25)]
+==================== v1_medio
+Gerações executadas: 20
+Aprovação na 1ª tentativa: 7 (35%)
+Aprovação na 2ª tentativa: 6 (30%)
+Fallback: 7 (35%)
+Eficácia da correção (2ª aprovada / 2ª enviada): 6/13
+Média de correções do C# (aprovadas): 1.3
+Cobertura média da IA (aprovadas): 91%
+Letras ignoradas (média, aprovadas): 15.5
+Média de becos sem saída — IA: 3.2
+Média de becos sem saída — fallback: 1.3
+Média de bifurcações — IA: 4.4
+Média de bifurcações — fallback: 1.6
+Média de caminho mínimo (salas) — IA: 7.6
+Média de caminho mínimo (salas) — fallback: 9.3
+Média de caminho mínimo (células) — IA: 13.2
+Média de caminho mínimo (células) — fallback: 16.6
+Média de decisões no caminho mínimo — IA: 3.2
+Média de decisões no caminho mínimo — fallback: 1.4
+Média de profundidade média dos becos — IA: 1.8
+Média de profundidade média dos becos — fallback: 2.8
+Média de caminhos alternativos — IA: 1.0
+Média de caminhos alternativos — fallback: 0.7
+Média de retas ≥3 ligações — IA: 1.6
+Média de retas ≥3 ligações — fallback: 2.3
+Média de salas fora do caminho — IA: 8.4
+Média de salas fora do caminho — fallback: 6.7
+Proporção H média (IA): 0.51
+Salas acessíveis (mín, todas): 16/16
+Diversidade Hamming média — todas / só IA: 12.6% / 12.1%
+Diferença Jaccard das ligações — todas / só IA: 48% / 46%
+Par mais parecido (Hamming mín.) / matrizes idênticas: 2.5% / 0
+Tempo narrativa (média): 4.2s
+Tempo HTTP 1ª tentativa (média; máx): 5.7s; 19.4s
+Tempo HTTP 2ª tentativa (média; máx): 6.1s; 12.2s
+Tempo total da geração (média; máx): 14.1s; 26.0s
+Tempo do fallback (média): 97 ms
+Erros de JSON/formato (gerações): 1
+Motivos de rejeição (tentativas): {'dependência do C#': 9, 'túneis repetidos': 2, '3 corredores retos de ponta a ponta': 6, 'desequilíbrio de direções': 1, '4 corredores retos de ponta a ponta': 1, 'formato': 1}
+Comprimento médio dos túneis escritos: 5.95 letras (pedido 3–6)
+Túneis mais frequentes: [('EDDDDD', 12), ('DEEDDD', 11), ('DDFDEF', 9), ('DDDDDD', 9), ('DDEEDDD', 8), ('DFDFD', 7)]
+==================== v1_dificil
+Gerações executadas: 20
+Aprovação na 1ª tentativa: 8 (40%)
+Aprovação na 2ª tentativa: 3 (15%)
+Fallback: 9 (45%)
+Eficácia da correção (2ª aprovada / 2ª enviada): 3/12
+Média de correções do C# (aprovadas): 0.6
+Cobertura média da IA (aprovadas): 97%
+Letras ignoradas (média, aprovadas): 30.8
+Média de becos sem saída — IA: 5.3
+Média de becos sem saída — fallback: 1.7
+Média de bifurcações — IA: 7.3
+Média de bifurcações — fallback: 3.2
+Média de caminho mínimo (salas) — IA: 10.3
+Média de caminho mínimo (salas) — fallback: 12.6
+Média de caminho mínimo (células) — IA: 18.5
+Média de caminho mínimo (células) — fallback: 23.1
+Média de decisões no caminho mínimo — IA: 5.4
+Média de decisões no caminho mínimo — fallback: 2.3
+Média de profundidade média dos becos — IA: 1.8
+Média de profundidade média dos becos — fallback: 2.5
+Média de caminhos alternativos — IA: 1.9
+Média de caminhos alternativos — fallback: 1.4
+Média de retas ≥3 ligações — IA: 3.5
+Média de retas ≥3 ligações — fallback: 2.8
+Média de salas fora do caminho — IA: 14.7
+Média de salas fora do caminho — fallback: 12.4
+Proporção H média (IA): 0.45
+Salas acessíveis (mín, todas): 25/25
+Diversidade Hamming média — todas / só IA: 14.6% / 14.6%
+Diferença Jaccard das ligações — todas / só IA: 51% / 51%
+Par mais parecido (Hamming mín.) / matrizes idênticas: 6.6% / 0
+Tempo narrativa (média): 4.0s
+Tempo HTTP 1ª tentativa (média; máx): 9.2s; 26.4s
+Tempo HTTP 2ª tentativa (média; máx): 8.6s; 12.6s
+Tempo total da geração (média; máx): 18.6s; 42.0s
+Tempo do fallback (média): 110 ms
+Erros de JSON/formato (gerações): 1
+Motivos de rejeição (tentativas): {'3 corredores retos de ponta a ponta': 1, '4 corredores retos de ponta a ponta': 2, 'túneis repetidos': 3, 'dependência do C#': 8, 'poucos becos sem saída': 6, 'formato': 1}
+Comprimento médio dos túneis escritos: 7.15 letras (pedido 3–6)
+Túneis mais frequentes: [('FDFDFDFDF', 14), ('DFDFDFDFD', 13), ('DFDFDF', 13), ('FDFDDE', 11), ('FDFDFDF', 11), ('DEDDFEFF', 11)]
+==================== final_facil
+Gerações executadas: 3
+Aprovação na 1ª tentativa: 0 (0%)
+Aprovação na 2ª tentativa: 0 (0%)
+Fallback: 0 (0%)
+Eficácia da correção (2ª aprovada / 2ª enviada): 0/0
+Média de correções do C# (aprovadas): 1.3
+Cobertura média da IA (aprovadas): nan%
+Letras ignoradas (média, aprovadas): 0.0
+Média de becos sem saída — IA: 1.7
+Média de becos sem saída — fallback: nan
+Média de bifurcações — IA: 1.3
+Média de bifurcações — fallback: nan
+Média de caminho mínimo (salas) — IA: 5.7
+Média de caminho mínimo (salas) — fallback: nan
+Média de caminho mínimo (células) — IA: 9.3
+Média de caminho mínimo (células) — fallback: nan
+Média de decisões no caminho mínimo — IA: 1.7
+Média de decisões no caminho mínimo — fallback: nan
+Média de profundidade média dos becos — IA: 1.7
+Média de profundidade média dos becos — fallback: nan
+Média de caminhos alternativos — IA: 0.3
+Média de caminhos alternativos — fallback: nan
+Média de retas ≥3 ligações — IA: 0.0
+Média de retas ≥3 ligações — fallback: nan
+Média de salas fora do caminho — IA: 3.3
+Média de salas fora do caminho — fallback: nan
+Proporção H média (IA): 0.61
+Salas acessíveis (mín, todas): 9/9
+Diversidade Hamming média — todas / só IA: 12.2% / 12.2%
+Diferença Jaccard das ligações — todas / só IA: 52% / 52%
+Par mais parecido (Hamming mín.) / matrizes idênticas: 8.2% / 0
+Tempo narrativa (média): 3.9s
+Tempo HTTP 1ª tentativa (média; máx): 6.5s; 7.4s
+Tempo HTTP 2ª tentativa (média; máx): -
+Tempo total da geração (média; máx): 10.7s; 12.0s
+Tempo do fallback (média): -
+Erros de JSON/formato (gerações): 0
+Motivos de rejeição (tentativas): {'': 3}
+Comprimento médio dos túneis escritos: nan letras (pedido 3–6)
+Túneis mais frequentes: []

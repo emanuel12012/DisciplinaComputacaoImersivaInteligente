@@ -1,0 +1,9 @@
+dificuldade,condicao,n,aprovadosT1,taxaT1,ic95inf,ic95sup,aceitosFinal,taxaFinal,fallbackRejeicao,fallbackComunicacao,paresValidos,soLLM_T1,soAleatorio_T1,pMcNemarT1,tempoMedioMs,mediaSolicitadasT1,mediaAbertasT1,mediaCoberturaT1,brutoConectadoT1_taxa,brutoSaidaAlcancavelT1_taxa,candBecosT1,candBifurcacoesT1,candCaminhoT1,candLacosT1,candMedidosT1
+facil,LLM,30,30,1,0.886,1,30,1,0,0,,,,,6003.954,11.333,8.7,0.975,0.9,0.9,2.7,2.233,5.133,0.9,30
+facil,aleatorio_posicoes,30,30,1,0.886,1,30,1,0,0,30,0,0,1,0.104,11.333,8.7,0.971,0.9,0.9,2.5,2.1,5,0.933,30
+medio,LLM,30,15,0.5,0.332,0.668,23,0.767,7,0,,,,,5140.183,33.1,12.733,0.796,0.345,0.655,5.241,4.552,7.414,0.828,29
+medio,aleatorio_posicoes,30,15,0.5,0.332,0.668,27,0.9,3,0,29,7,7,1,0.09,12.733,12.2,0.773,0.103,0.345,4.828,3.69,7.69,0.621,29
+medio,aleatorio_letras,30,15,0.5,0.332,0.668,23,0.767,7,0,30,6,6,1,0.122,33.1,14.267,0.889,0.5,0.667,4.667,4.033,7.533,0.933,30
+dificil,LLM,30,21,0.7,0.521,0.833,24,0.8,6,0,,,,,7101.643,71.467,23.467,0.901,0.69,0.931,6.69,7.517,9.966,1.897,29
+dificil,aleatorio_posicoes,30,18,0.6,0.423,0.754,29,0.967,1,0,29,8,5,0.58105,0.097,23.467,22.2,0.85,0.103,0.345,6.655,7.241,9.828,1.862,29
+dificil,aleatorio_letras,30,23,0.767,0.591,0.882,29,0.967,1,0,30,5,7,0.77441,0.127,71.467,25.9,0.996,0.967,1,6.5,7.667,9.6,2,30

@@ -1,0 +1,16 @@
+{
+    "modelo": "qwen2.5:3b",
+    "temperatura": 0.800000011920929,
+    "proporcaoLacos": 0.15000000596046449,
+    "numCtx": 1024,
+    "tentativasIA": 2,
+    "primeiraSeed": 10007,
+    "passoSeed": 7907,
+    "ramMB": 32564,
+    "charada": true,
+    "estadoLimpo": true,
+    "ollamaUrl": "http://127.0.0.1:11434/api/generate",
+    "unity": "6000.5.10f1",
+    "cpu": "Intel(R) Core(TM) i5-8500 CPU @ 3.00GHz",
+    "gpu": "NVIDIA Quadro P620"
+}
